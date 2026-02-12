@@ -1,8 +1,12 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"github.com/emmanuel0904/message"
+)
 
 func main() {
+
 	var myName = "Jayson"
 	fmt.Println("myName = ", myName)
 
